@@ -1,0 +1,183 @@
+{"type": "FeatureCollection","crs": {  "type": "name",  "properties": {"name": "EPSG:4326"}},"features": [{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499820.549699, 1095602.991617]
+    },
+  "properties": {
+    "_join_type": "within",
+    "target_NCANTON": "LA UNION",
+    "TIPOMEP": "COLEGIOS ACAD\uffffffc9MICOS DIURNO",
+    "id": 169,
+    "CODIGOPRES": 0,
+    "DEPENDENCI": "PRI",
+    "DIRECCION_": "SAN JOSE",
+    "NOMBRE": "SAINT CLARE",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "_target_id": 248,
+    "CIRCUITO": 10,
+    "DISTRITO": "TRES RIOS",
+    "APOYO": 0,
+    "POBLADO": "MONTUFAR",
+    "DIRECTA": 0,
+    "DIRECTOR": "EUGENIA RODRIGUEZ UGALDE",
+    "TEL_": 22798902,
+    "MATRICULA": 539  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [500253.110358, 1095733.556633]
+    },
+  "properties": {
+    "_join_type": "within",
+    "target_NCANTON": "LA UNION",
+    "TIPOMEP": "COLEGIOS ACAD\uffffffc9MICOS DIURNO",
+    "id": 174,
+    "CODIGOPRES": 0,
+    "DEPENDENCI": "PRI",
+    "DIRECCION_": "SAN JOSE",
+    "NOMBRE": "SAINT GREGORY",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "_target_id": 241,
+    "CIRCUITO": 10,
+    "DISTRITO": "SAN JUAN",
+    "APOYO": 0,
+    "POBLADO": "HERRAN",
+    "DIRECTA": 0,
+    "DIRECTOR": "ANA VICTORIA ROSABAL COTO",
+    "TEL_": 22794444,
+    "MATRICULA": 156  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [500264.539388, 1096734.884722]
+    },
+  "properties": {
+    "_join_type": "within",
+    "target_NCANTON": "LA UNION",
+    "TIPOMEP": "COLEGIOS ACAD\uffffffc9MICOS DIURNO",
+    "id": 176,
+    "CODIGOPRES": 0,
+    "DEPENDENCI": "PRI",
+    "DIRECCION_": "SAN JOSE",
+    "NOMBRE": "ANGLOAMERICANO",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "_target_id": 227,
+    "CIRCUITO": 10,
+    "DISTRITO": "CONCEPCION",
+    "APOYO": 0,
+    "POBLADO": "CALLE BONILLA",
+    "DIRECTA": 0,
+    "DIRECTOR": "JORGE URRUTIA CASTRO",
+    "TEL_": 22792626,
+    "MATRICULA": 381  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [501017.167002, 1096834.193649]
+    },
+  "properties": {
+    "_join_type": "within",
+    "target_NCANTON": "LA UNION",
+    "TIPOMEP": "COLEGIOS ACAD\uffffffc9MICOS DIURNO",
+    "id": 389,
+    "CODIGOPRES": 0,
+    "DEPENDENCI": "PRI",
+    "DIRECCION_": "CARTAGO",
+    "NOMBRE": "SAINT JOSSELYN DAY SCHOOL",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "_target_id": 227,
+    "CIRCUITO": 9,
+    "DISTRITO": "CONCEPCION",
+    "APOYO": 0,
+    "POBLADO": "SALITRILLO",
+    "DIRECTA": 0,
+    "DIRECTOR": "MARCO VINICIO RODRIGUEZ B.",
+    "TEL_": 22795489,
+    "MATRICULA": 76  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [500966.848467, 1098817.133304]
+    },
+  "properties": {
+    "_join_type": "within",
+    "target_NCANTON": "LA UNION",
+    "TIPOMEP": "COLEGIOS ACAD\uffffffc9MICOS DIURNO",
+    "id": 390,
+    "CODIGOPRES": 0,
+    "DEPENDENCI": "PRI",
+    "DIRECCION_": "CARTAGO",
+    "NOMBRE": "MARIAN BAKER",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "_target_id": 221,
+    "CIRCUITO": 9,
+    "DISTRITO": "SAN RAMON",
+    "APOYO": 15,
+    "POBLADO": "SAN RAMON TRES RIOS",
+    "DIRECTA": 0,
+    "DIRECTOR": "SYLVIA ELENA SOTO MENDEZ",
+    "TEL_": 22730024,
+    "MATRICULA": 87  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [500513.338181, 1093864.544480]
+    },
+  "properties": {
+    "_join_type": "within",
+    "target_NCANTON": "LA UNION",
+    "TIPOMEP": "COLEGIOS ACAD\uffffffc9MICOS DIURNO",
+    "id": 391,
+    "CODIGOPRES": 4059,
+    "DEPENDENCI": "PUB",
+    "DIRECCION_": "CARTAGO",
+    "NOMBRE": "SAN DIEGO",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "_target_id": 255,
+    "CIRCUITO": 9,
+    "DISTRITO": "SAN DIEGO",
+    "APOYO": 0,
+    "POBLADO": "SANTIAGO DEL MONTE",
+    "DIRECTA": 0,
+    "DIRECTOR": "NORMA PATRICIA BLANCO QUIR\uffffffd3S",
+    "TEL_": 22792929,
+    "MATRICULA": 496  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499902.840080, 1094832.477413]
+    },
+  "properties": {
+    "_join_type": "within",
+    "target_NCANTON": "LA UNION",
+    "TIPOMEP": "COLEGIOS ACAD\uffffffc9MICOS DIURNO",
+    "id": 393,
+    "CODIGOPRES": 5834,
+    "DEPENDENCI": "PUB",
+    "DIRECCION_": "CARTAGO",
+    "NOMBRE": "UNID. PEDAG. SAN DIEGO",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "_target_id": 255,
+    "CIRCUITO": 9,
+    "DISTRITO": "SAN DIEGO",
+    "APOYO": 0,
+    "POBLADO": "SAN DIEGO",
+    "DIRECTA": 0,
+    "DIRECTOR": "JUAN MARTIN ROJAS GOMEZ",
+    "TEL_": 22795011,
+    "MATRICULA": 426  }
+}]}

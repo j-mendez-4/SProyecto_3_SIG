@@ -1,0 +1,225 @@
+{"type": "FeatureCollection","crs": {  "type": "name",  "properties": {"name": "EPSG:4326"}},"features": [{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [500602.956029, 1099157.235371]
+    },
+  "properties": {
+    "_target_id": 221,
+    "_join_type": "within",
+    "HOJA": "ISTARU",
+    "CATEGORIA": "P3",
+    "NOMBRE": "SAN RAMON",
+    "target_NCANTON": "LA UNION",
+    "id": 1316  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [502732.867894, 1097783.284801]
+    },
+  "properties": {
+    "_target_id": 212,
+    "_join_type": "within",
+    "HOJA": "ISTARU",
+    "CATEGORIA": "P2",
+    "NOMBRE": "ALTO CARMEN",
+    "target_NCANTON": "LA UNION",
+    "id": 1322  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [502229.384509, 1097118.346070]
+    },
+  "properties": {
+    "_target_id": 212,
+    "_join_type": "within",
+    "HOJA": "ISTARU",
+    "CATEGORIA": "P3",
+    "NOMBRE": "DULCE NOMBRE",
+    "target_NCANTON": "LA UNION",
+    "id": 1330  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [501655.528380, 1095459.705133]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "HOJA": "ISTARU",
+    "CATEGORIA": "C_c",
+    "NOMBRE": "TRES RIOS",
+    "target_NCANTON": "LA UNION",
+    "id": 1343  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [502255.578655, 1095559.052563]
+    },
+  "properties": {
+    "_target_id": 242,
+    "_join_type": "within",
+    "HOJA": "ISTARU",
+    "CATEGORIA": "P3",
+    "NOMBRE": "SAN RAFAEL",
+    "target_NCANTON": "LA UNION",
+    "id": 1344  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [500513.447850, 1093864.212693]
+    },
+  "properties": {
+    "_target_id": 255,
+    "_join_type": "within",
+    "HOJA": "ISTARU",
+    "CATEGORIA": "P2",
+    "NOMBRE": "SANTIAGO DEL MONTE",
+    "target_NCANTON": "LA UNION",
+    "id": 1358  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [502904.301932, 1094433.451548]
+    },
+  "properties": {
+    "_target_id": 242,
+    "_join_type": "within",
+    "HOJA": "ISTARU",
+    "CATEGORIA": "P2",
+    "NOMBRE": "SAN VICENTE",
+    "target_NCANTON": "LA UNION",
+    "id": 1359  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [502513.875426, 1096432.447080]
+    },
+  "properties": {
+    "_target_id": 242,
+    "_join_type": "within",
+    "HOJA": "ISTARU",
+    "CATEGORIA": "P2",
+    "NOMBRE": "YERBABUENA",
+    "target_NCANTON": "LA UNION",
+    "id": 1429  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [502104.941567, 1094959.281001]
+    },
+  "properties": {
+    "_target_id": 242,
+    "_join_type": "within",
+    "HOJA": "ISTARU",
+    "CATEGORIA": "P2",
+    "NOMBRE": "CARPINTERA",
+    "target_NCANTON": "LA UNION",
+    "id": 1432  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499938.155545, 1097501.936187]
+    },
+  "properties": {
+    "_target_id": 227,
+    "_join_type": "within",
+    "HOJA": "ABRA",
+    "CATEGORIA": "P3",
+    "NOMBRE": "CONCEPCION",
+    "target_NCANTON": "LA UNION",
+    "id": 4185  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [498830.708924, 1095690.610982]
+    },
+  "properties": {
+    "_target_id": 241,
+    "_join_type": "within",
+    "HOJA": "ABRA",
+    "CATEGORIA": "P3",
+    "NOMBRE": "SAN JUAN",
+    "target_NCANTON": "LA UNION",
+    "id": 4223  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499902.949740, 1094832.145624]
+    },
+  "properties": {
+    "_target_id": 255,
+    "_join_type": "within",
+    "HOJA": "ABRA",
+    "CATEGORIA": "P2",
+    "NOMBRE": "SAN DIEGO",
+    "target_NCANTON": "LA UNION",
+    "id": 4235  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [496199.582253, 1093824.039001]
+    },
+  "properties": {
+    "_target_id": 265,
+    "_join_type": "within",
+    "HOJA": "ABRA",
+    "CATEGORIA": "P2",
+    "NOMBRE": "RIO AZUL",
+    "target_NCANTON": "LA UNION",
+    "id": 4248  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [498757.720077, 1093755.293133]
+    },
+  "properties": {
+    "_target_id": 265,
+    "_join_type": "within",
+    "HOJA": "ABRA",
+    "CATEGORIA": "P2",
+    "NOMBRE": "RINCON MESEN",
+    "target_NCANTON": "LA UNION",
+    "id": 4250  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [497624.761013, 1093529.733338]
+    },
+  "properties": {
+    "_target_id": 265,
+    "_join_type": "within",
+    "HOJA": "ABRA",
+    "CATEGORIA": "P2",
+    "NOMBRE": "QUEBRADAS",
+    "target_NCANTON": "LA UNION",
+    "id": 4469  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499938.700988, 1095821.538102]
+    },
+  "properties": {
+    "_target_id": 241,
+    "_join_type": "within",
+    "HOJA": "ABRA",
+    "CATEGORIA": "P2",
+    "NOMBRE": "SAN JUAN",
+    "target_NCANTON": "LA UNION",
+    "id": 5086  }
+}]}

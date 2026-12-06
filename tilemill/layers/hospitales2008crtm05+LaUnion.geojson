@@ -1,0 +1,17 @@
+{"type": "FeatureCollection","crs": {  "type": "name",  "properties": {"name": "EPSG:4326"}},"features": [{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [502556.000000, 1098556.000000]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "CANTON": "LA UNION",
+    "PROVINCIA": "CARTAGO",
+    "TELEFONO": "2279-9192 / 2279-5086 / 2229-5688",
+    "NOMBRE": "HOSPITAL DR. ROBERTO CHACON PAUT TRES RIOS",
+    "target_NCANTON": "LA UNION",
+    "id": 18  }
+}]}

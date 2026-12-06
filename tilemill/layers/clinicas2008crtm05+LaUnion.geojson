@@ -1,0 +1,188 @@
+{"type": "FeatureCollection","crs": {  "type": "name",  "properties": {"name": "EPSG:4326"}},"features": [{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [502653.160196, 1094975.926444]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "CANTON": "LA UNION",
+    "PROVINCIA": "CARTAGO",
+    "RECURSOS": "ND",
+    "TIPO": "PRIVADA",
+    "NOMBRE": "EBAIS LOS SAUCES",
+    "target_NCANTON": "LA UNION",
+    "id": 76  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [502279.160196, 1095627.926444]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "CANTON": "LA UNION",
+    "PROVINCIA": "CARTAGO",
+    "RECURSOS": "ND",
+    "TIPO": "C.C.S.S",
+    "NOMBRE": "EBAIS TRES RIOS",
+    "target_NCANTON": "LA UNION",
+    "id": 77  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [503250.160196, 1095358.926444]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "CANTON": "LA UNION",
+    "PROVINCIA": "CARTAGO",
+    "RECURSOS": "ND",
+    "TIPO": "C.C.S.S",
+    "NOMBRE": "EBAIS SAN RAFAEL",
+    "target_NCANTON": "LA UNION",
+    "id": 76  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499553.160196, 1094846.926444]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "CANTON": "LA UNION",
+    "PROVINCIA": "CARTAGO",
+    "RECURSOS": "ND",
+    "TIPO": "C.C.S.S",
+    "NOMBRE": "EBAIS MONTUFAR",
+    "target_NCANTON": "LA UNION",
+    "id": 76  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [498768.160196, 1094928.926444]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "CANTON": "LA UNION",
+    "PROVINCIA": "CARTAGO",
+    "RECURSOS": "ND",
+    "TIPO": "C.C.S.S",
+    "NOMBRE": "EBAIS VILLAS DE AYARCO",
+    "target_NCANTON": "LA UNION",
+    "id": 76  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499818.160196, 1094588.926444]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "CANTON": "LA UNION",
+    "PROVINCIA": "CARTAGO",
+    "RECURSOS": "ND",
+    "TIPO": "C.C.S.S",
+    "NOMBRE": "EBAIS SAN DIEGO",
+    "target_NCANTON": "LA UNION",
+    "id": 76  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [502714.160196, 1097465.926444]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "CANTON": "LA UNION",
+    "PROVINCIA": "CARTAGO",
+    "RECURSOS": "ND",
+    "TIPO": "C.C.S.S",
+    "NOMBRE": "EBAIS EL ALTO DEL CARMEN",
+    "target_NCANTON": "LA UNION",
+    "id": 76  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [502131.160196, 1097058.926444]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "CANTON": "LA UNION",
+    "PROVINCIA": "CARTAGO",
+    "RECURSOS": "ND",
+    "TIPO": "C.C.S.S",
+    "NOMBRE": "EBAIS DULCE NOMBRE",
+    "target_NCANTON": "LA UNION",
+    "id": 76  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [501005.000000, 1096803.000000]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "CANTON": "LA UNION",
+    "PROVINCIA": "CARTAGO",
+    "RECURSOS": "ND",
+    "TIPO": "C.C.S.S",
+    "NOMBRE": "EBAIS PAJARO AZUL",
+    "target_NCANTON": "LA UNION",
+    "id": 76  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [500373.160196, 1097803.926444]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "CANTON": "LA UNION",
+    "PROVINCIA": "CARTAGO",
+    "RECURSOS": "ND",
+    "TIPO": "C.C.S.S",
+    "NOMBRE": "EBAIS CONCEPCION OESTE",
+    "target_NCANTON": "LA UNION",
+    "id": 76  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [496256.160196, 1093714.926444]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "CANTON": "LA UNION",
+    "PROVINCIA": "CARTAGO",
+    "RECURSOS": "ND",
+    "TIPO": "C.C.S.S",
+    "NOMBRE": "EBAIS RIO AZUL",
+    "target_NCANTON": "LA UNION",
+    "id": 76  }
+}]}

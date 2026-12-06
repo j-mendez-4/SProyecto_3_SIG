@@ -1,0 +1,232 @@
+{"type": "FeatureCollection","crs": {  "type": "name",  "properties": {"name": "EPSG:4326"}},"features": [{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [501520.970750, 1095591.972213]
+    },
+  "properties": {
+    "id": 381,
+    "target_NCANTON": "LA UNION",
+    "CODDIST": 30301,
+    "TELEFONO": "279-6469 / 279-9072/Fax: 279-9112",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "BANCO": "BANCO NACIONAL DE COSTA RICA",
+    "AGENCIA": "TRES RIOS",
+    "_target_id": 248,
+    "DISTRITO": "TRES RIOS",
+    "DIRECCION": "100 M NORTE Y 100 M NORORESTE DEL PARQUE CENTRAL",
+    "HORARIO": "LUN/VIER DE 8:30AM - 3:45PM/AUTOBANCO 8:30AM - 3:45PM",
+    "SERVICIOS": "AUTO BANCO  CAJERO AUTOM  BUZON NOCTURNO  CUSTODIA DE VALORES  PLATAFORMA DE SERVICIOS  SERVICIOS INTERNACIONALES.",
+    "_join_type": "within"  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [501353.635081, 1095483.692047]
+    },
+  "properties": {
+    "id": 382,
+    "target_NCANTON": "LA UNION",
+    "CODDIST": 30301,
+    "TELEFONO": "278-3915/Fax:278-3893",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "BANCO": "BANCO POPULAR",
+    "AGENCIA": "TRES RIOS",
+    "_target_id": 248,
+    "DISTRITO": "TRES RIOS",
+    "DIRECCION": "100 SUR CRUZ ROJA\uffffffa0 DE LA LOCALIDAD",
+    "HORARIO": "LUN/SAB DE 8.15 AM- 7.00 PM.",
+    "SERVICIOS": "PERIFERICA URBANA CAJERO AUTOM.",
+    "_join_type": "within"  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [501509.341918, 1095712.300293]
+    },
+  "properties": {
+    "id": 383,
+    "target_NCANTON": "LA UNION",
+    "CODDIST": 30301,
+    "TELEFONO": "279-9061/Fax:279-5669",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "BANCO": "BANCO CREDITO AGRICOLA DE CARTAGO",
+    "AGENCIA": "TRES RIOS",
+    "_target_id": 248,
+    "DISTRITO": "TRES RIOS",
+    "DIRECCION": "100 M. NORTE DEL BAR LA UNION",
+    "HORARIO": "LUN/VIER DE 8:30 A.M. - 5:00 P.M",
+    "SERVICIOS": "AUTOBANCO  CENTRO DE NEGOCIOS  PUNTO COMERCIAL  CAJERO AUTOM.",
+    "_join_type": "within"  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [501473.930101, 1095515.769572]
+    },
+  "properties": {
+    "id": 384,
+    "target_NCANTON": "LA UNION",
+    "CODDIST": 30301,
+    "TELEFONO": "NA",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "BANCO": "BANCO CREDITO AGRICOLA DE CARTAGO",
+    "AGENCIA": "MUNICIPALIDAD DE TRES RIOS",
+    "_target_id": 248,
+    "DISTRITO": "TRES RIOS",
+    "DIRECCION": "COSTADO NORTE DEL PARQUE CENTRAL  INSTALACIONES DE LA MUNICIPALIDAD",
+    "HORARIO": "NA",
+    "SERVICIOS": "CAJERO AUTOMATICO",
+    "_join_type": "within"  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499926.526827, 1094785.031651]
+    },
+  "properties": {
+    "id": 385,
+    "target_NCANTON": "LA UNION",
+    "CODDIST": 30302,
+    "TELEFONO": "278-1512/ 278-1317/Fax:278-1138",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "BANCO": "BANCO DE COSTA RICA",
+    "AGENCIA": "TERRAMALL",
+    "_target_id": 255,
+    "DISTRITO": "SAN DIEGO",
+    "DIRECCION": "LOCAL S-9  CONTIGUO ENTRADA AL SUPERMERCADO",
+    "HORARIO": "LUN/VIER DE 11:00 A.M.- 6:00 P.M.",
+    "SERVICIOS": "CAJERO AUTOM.  PLATAFORMA DE SERVICIOS  SERVICIOS INTERNACIONALES",
+    "_join_type": "within"  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499932.009946, 1094809.915752]
+    },
+  "properties": {
+    "id": 386,
+    "target_NCANTON": "LA UNION",
+    "CODDIST": 30302,
+    "TELEFONO": "278-7522/Fax:278-7514",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "BANCO": "BANCO CREDITO AGRICOLA DE CARTAGO",
+    "AGENCIA": "TERRAMALL",
+    "_target_id": 255,
+    "DISTRITO": "SAN DIEGO",
+    "DIRECCION": "CENTRO COMERCIAL TERRAMALL  FRENTE A PERIMERCADO",
+    "HORARIO": "LUN/VIER DE 8:30 A.M. - 5:00 P.M",
+    "SERVICIOS": "PUNTO COMERCIAL  CAJERO AUTOM.",
+    "_join_type": "within"  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499937.492949, 1094771.207125]
+    },
+  "properties": {
+    "id": 387,
+    "target_NCANTON": "LA UNION",
+    "CODDIST": 30302,
+    "TELEFONO": "278-6898",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "BANCO": "BANCO INTERFIN",
+    "AGENCIA": "TERRAMALL",
+    "_target_id": 255,
+    "DISTRITO": "SAN DIEGO",
+    "DIRECCION": "COMPLEJO COMERCIAL TERRAMALL",
+    "HORARIO": "LUN/VIER DE 1:00 AM - 9:00 PM/SAB DE 1:00PM A 4:00PM",
+    "SERVICIOS": "SERVICIOS PERSONALES  SERVICIOS EMPRESARIALES  CAJERO AUTOM.",
+    "_join_type": "within"  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499948.678487, 1094818.210429]
+    },
+  "properties": {
+    "id": 388,
+    "target_NCANTON": "LA UNION",
+    "CODDIST": 30302,
+    "TELEFONO": "278-9325/Fax:518-0308",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "BANCO": "BANCO CUSCATLAN",
+    "AGENCIA": "TERRAMALL",
+    "_target_id": 255,
+    "DISTRITO": "SAN DIEGO",
+    "DIRECCION": "CENTRO COMERCIAL TERRAMALL  LOCAL 234",
+    "HORARIO": "LUN/VIER DE 10:00 A.M. - 6:30 P.M/.SAB DE 10:00 A.M. - 2:00 P.M.",
+    "SERVICIOS": "BANCA PERSONAL  BANCA EMPRESARIAL  CAJERO AUTOM.",
+    "_join_type": "within"  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499967.978873, 1094804.385900]
+    },
+  "properties": {
+    "id": 389,
+    "target_NCANTON": "LA UNION",
+    "CODDIST": 30302,
+    "TELEFONO": "295-9797/ 800 San Jose",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "BANCO": "BANCO BAC-SAN JOSE",
+    "AGENCIA": "TRES RIOS-TERRAMALL",
+    "_target_id": 255,
+    "DISTRITO": "SAN DIEGO",
+    "DIRECCION": "LOCAL INTERNO EN PERMERCADOS",
+    "HORARIO": "LUN/SAB DE 10AM-8PM",
+    "SERVICIOS": "BANCA PERSONAL  BANCA CORPORATIVA  CAJERO AUTOM.",
+    "_join_type": "within"  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499965.237307, 1094771.207088]
+    },
+  "properties": {
+    "id": 390,
+    "target_NCANTON": "LA UNION",
+    "CODDIST": 30302,
+    "TELEFONO": "278 9888/Fax:278 9536",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "BANCO": "SCOTIABANK",
+    "AGENCIA": "TERRAMALL",
+    "_target_id": 255,
+    "DISTRITO": "SAN DIEGO",
+    "DIRECCION": "CENTRO COMERCIAL TERRAMALL  CARRETERA A CARTAGO.",
+    "HORARIO": "LUN/VIER DE 10:00\uffffffa0A.M. - 6:00\uffffffa0P.M/SAB DE 10:00\uffffffa0A.M. - 5:00\uffffffa0P.M.",
+    "SERVICIOS": "BANCA PERSONAL  BANCA COMERCIAL  CAJERO AUTOM.",
+    "_join_type": "within"  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499951.419984, 1094790.561412]
+    },
+  "properties": {
+    "id": 391,
+    "target_NCANTON": "LA UNION",
+    "CODDIST": 30302,
+    "TELEFONO": "291-40-01",
+    "PROVINCIA": "CARTAGO",
+    "CANTON": "LA UNION",
+    "BANCO": "BANCO UNO",
+    "AGENCIA": "TERRAMALL",
+    "_target_id": 255,
+    "DISTRITO": "SAN DIEGO",
+    "DIRECCION": "CENTRO COMERCIAL TERRAMALL.",
+    "HORARIO": "LUN/VIER DE 10:00AM-7:00PM/SAB DE 10:00AM - 7:00PM/DOM DE 10:00AM A 6:00PM",
+    "SERVICIOS": "BANCA PERSONAL  BANCA CORPORATIVA  CAJERO AUTOM.",
+    "_join_type": "within"  }
+}]}

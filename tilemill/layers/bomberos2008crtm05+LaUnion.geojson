@@ -1,0 +1,21 @@
+{"type": "FeatureCollection","crs": {  "type": "name",  "properties": {"name": "EPSG:4326"}},"features": [{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [501034.749571, 1095346.100084]
+    },
+  "properties": {
+    "_target_id": 248,
+    "_join_type": "within",
+    "DISTRITO": "TRES RIOS",
+    "PROVINCIA": "CARTAGO",
+    "FORESTALES": "NO",
+    "CANTON": "LA UNION",
+    "RESCATE": "NO",
+    "INFRAESTRU": "EDIFICIO DE DOS PLANTAS",
+    "DIRECCION": "DEL CEMENTERIO TRES RIOS 300 M SUR Y 300 M OESTE",
+    "EXTINTORAS": "1 UNIDAD",
+    "NOMBRE": "ESTACION BOMBEROS TRES RIOS",
+    "target_NCANTON": "LA UNION",
+    "id": 23  }
+}]}

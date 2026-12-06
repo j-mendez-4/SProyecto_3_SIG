@@ -1,0 +1,69 @@
+{"type": "FeatureCollection","crs": {  "type": "name",  "properties": {"name": "EPSG:4326"}},"features": [{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [499963.156478, 1097485.346722]
+    },
+  "properties": {
+    "_join_type": "within",
+    "ASOCIACION": "NA",
+    "OTRO_NOMBR": "ESTACION DE SERVICIO AYARCO",
+    "DIRECCION": "100 M SUR- 150 M ESTE DE HIPERMAS- CURRIDABAT",
+    "NOMBRE_REC": "CORPOTACION INMOBILIARIA LA CABANA- S.A.",
+    "CODIGO": 2547,
+    "_target_id": 227,
+    "NUMERO": 140,
+    "target_NCANTON": "LA UNION",
+    "id": 254  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [501473.158412, 1095616.743780]
+    },
+  "properties": {
+    "_join_type": "within",
+    "ASOCIACION": "ACEC",
+    "OTRO_NOMBR": "ESTACION LA UNION",
+    "DIRECCION": "300 M. OESTE MUNICIPALIDAD DE LA UNION",
+    "NOMBRE_REC": "GASOLINERIA Y LUBRICENTRO LA UNION S.A.",
+    "CODIGO": 0,
+    "_target_id": 248,
+    "NUMERO": 141,
+    "target_NCANTON": "LA UNION",
+    "id": 255  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [501527.560400, 1095350.320022]
+    },
+  "properties": {
+    "_join_type": "within",
+    "ASOCIACION": "NA",
+    "OTRO_NOMBR": "NA",
+    "DIRECCION": "400 M SUR PANADERIA MUSMANNI",
+    "NOMBRE_REC": "SERVICENTRO TRES RIOS- S.A.",
+    "CODIGO": 2481,
+    "_target_id": 248,
+    "NUMERO": 142,
+    "target_NCANTON": "LA UNION",
+    "id": 256  }
+},{
+  "type": "Feature",
+  "geometry": {
+      "type": "Point",
+      "coordinates": [500820.137860, 1095681.974973]
+    },
+  "properties": {
+    "_join_type": "within",
+    "ASOCIACION": "NA",
+    "OTRO_NOMBR": "antes SERVICENTRO PETATLAN",
+    "DIRECCION": "FRENTE CEMENTERIO TRES RIOS-LA UNION",
+    "NOMBRE_REC": "TOTAL PETROLEO COSTA RICA- S.A.",
+    "CODIGO": 0,
+    "_target_id": 248,
+    "NUMERO": 143,
+    "target_NCANTON": "LA UNION",
+    "id": 257  }
+}]}

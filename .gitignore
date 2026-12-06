@@ -1,0 +1,20 @@
+# Archivos temporales
+*.tmp
+*.log
+*.bak
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configuraciones locales
+.vscode/
+.idea/
+
+# Caché
+cache/
+__pycache__/
+
+# Evitar duplicar los mosaicos publicados
+/3.output/tiles/

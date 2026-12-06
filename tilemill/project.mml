@@ -1,0 +1,386 @@
+{
+  "bounds": [
+    -84.0519,
+    9.866,
+    -83.9342,
+    9.9538
+  ],
+  "center": [
+    -83.9851,
+    9.9081,
+    13
+  ],
+  "format": "png",
+  "interactivity": false,
+  "minzoom": 13,
+  "maxzoom": 19,
+  "srs": "+proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0.0 +k=1.0 +units=m +nadgrids=@null +wktext +no_defs +over",
+  "Stylesheet": [
+    "style.mss"
+  ],
+  "Layer": [
+    {
+      "geometry": "polygon",
+      "extent": [
+        4.450535435560366,
+        9.76235368237117,
+        4.542499693167432,
+        9.835051899910464
+      ],
+      "id": "aux",
+      "class": "",
+      "Datasource": {
+        "file": "C:\\Users\\Johan\\SProyecto_3_SIG\\2.processdata\\aux.LaUnion.geojson",
+        "id": "aux",
+        "project": "proyecto3sig",
+        "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "aux"
+    },
+    {
+      "geometry": "polygon",
+      "extent": [
+        4.450451611596265,
+        9.761818108255055,
+        4.542685842896041,
+        9.835032338216239
+      ],
+      "id": "aux2",
+      "class": "",
+      "Datasource": {
+        "file": "e:\\assignments\\Tarea01-Mendez-Johannes\\LaUnion2008crtm05.geojson"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "aux2",
+      "status": "off"
+    },
+    {
+      "geometry": "polygon",
+      "extent": [
+        4.454886900461509,
+        9.770707313479438,
+        4.536247086934328,
+        9.83004542222189
+      ],
+      "id": "actividades",
+      "class": "",
+      "Datasource": {
+        "file": "C:\\Users\\Johan\\SProyecto_3_SIG\\2.processdata\\LaUnion_amenityCRTM05-trim.geojson",
+        "id": "actividades",
+        "project": "proyecto3sig",
+        "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "actividades"
+    },
+    {
+      "geometry": "linestring",
+      "extent": [
+        4.454311241567066,
+        9.762362777070454,
+        4.542245172716449,
+        9.834752809680865
+      ],
+      "id": "curvas1",
+      "class": "",
+      "Datasource": {
+        "file": "e:\\assignments\\T04\\aux.LaUnion_contours_clip.geojson"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "curvas1"
+    },
+    {
+      "geometry": "linestring",
+      "extent": [
+        4.454311241567066,
+        9.762362777070454,
+        4.540961312019803,
+        9.834752809680865
+      ],
+      "id": "curvas2",
+      "class": "",
+      "Datasource": {
+        "file": "C:\\Users\\Johan\\SProyecto_3_SIG\\2.processdata\\aux.LaUnion_contours_clip2.geojson"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "curvas2"
+    },
+    {
+      "geometry": "linestring",
+      "extent": [
+        4.459117323217166,
+        9.762626550438148,
+        4.542245172716449,
+        9.830967039649641
+      ],
+      "id": "curvas3",
+      "class": "",
+      "Datasource": {
+        "file": "C:\\Users\\Johan\\SProyecto_3_SIG\\2.processdata\\aux.LaUnion_contours_clip3.geojson"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "curvas3"
+    },
+    {
+      "geometry": "linestring",
+      "extent": [
+        4.450536191636409,
+        9.76846806208018,
+        4.536218285014941,
+        9.834318723141077
+      ],
+      "id": "rios",
+      "class": "",
+      "Datasource": {
+        "file": "C:\\Users\\Johan\\SProyecto_3_SIG\\2.processdata\\LaUnion_waterwayCRTM05-trim.geojson",
+        "id": "rios",
+        "project": "proyecto3sig",
+        "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "rios"
+    },
+    {
+      "geometry": "linestring",
+      "extent": [
+        4.450805089776228,
+        9.762372573800391,
+        4.538845601874871,
+        9.83421084049037
+      ],
+      "id": "carreteras",
+      "class": "",
+      "Datasource": {
+        "file": "C:\\Users\\Johan\\SProyecto_3_SIG\\2.processdata\\LaUnion_highwayCRTM05-trim.geojson"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "carreteras"
+    },
+    {
+      "geometry": "linestring",
+      "extent": [
+        4.454490464377535,
+        9.770339626046702,
+        4.532676379458328,
+        9.82746616303702
+      ],
+      "id": "carreteras_aux",
+      "class": "",
+      "Datasource": {
+        "file": "C:\\Users\\Johan\\SProyecto_3_SIG\\2.processdata\\LaUnion_serviceCRTM05-trim.geojson",
+        "id": "carreteras_aux",
+        "project": "proyecto3sig",
+        "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "carreteras_aux"
+    },
+    {
+      "geometry": "polygon",
+      "extent": [
+        4.454448610880302,
+        9.76397412879411,
+        4.531421106037616,
+        9.826243945242293
+      ],
+      "id": "edificios",
+      "class": "",
+      "Datasource": {
+        "file": "C:\\Users\\Johan\\SProyecto_3_SIG\\2.processdata\\LaUnion_buildingCRTM05-trim.geojson",
+        "id": "edificios",
+        "project": "proyecto3sig",
+        "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "edificios"
+    },
+    {
+      "geometry": "polygon",
+      "extent": [
+        4.4525291143080725,
+        9.770368382295187,
+        4.52904022993846,
+        9.826495191666009
+      ],
+      "id": "recreacion",
+      "class": "",
+      "Datasource": {
+        "file": "C:\\Users\\Johan\\SProyecto_3_SIG\\2.processdata\\LaUnion_leisureCRTM05-trim.geojson",
+        "id": "recreacion",
+        "project": "proyecto3sig",
+        "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "recreacion"
+    },
+    {
+      "geometry": "point",
+      "extent": [
+        4.481072500244868,
+        9.778533175204636,
+        4.506447299840795,
+        9.82538710292358
+      ],
+      "id": "colegios",
+      "class": "",
+      "Datasource": {
+        "file": "layers\\colegiosdatosmep2008crtm05+LaUnion.geojson",
+        "id": "colegios",
+        "project": "proyecto3sig",
+        "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "colegios"
+    },
+    {
+      "geometry": "point",
+      "extent": [
+        4.4574357022928695,
+        9.778177531806994,
+        4.51612520533895,
+        9.82538710292358
+      ],
+      "id": "escuelas",
+      "class": "",
+      "Datasource": {
+        "file": "layers\\escuelasdiurnas2008crtm05+LaUnion.geojson"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "escuelas"
+    },
+    {
+      "geometry": "point",
+      "extent": [
+        4.490916399854821,
+        9.786559437784684,
+        4.505239533311844,
+        9.79489029331121
+      ],
+      "id": "bancos",
+      "class": "",
+      "Datasource": {
+        "file": "layers\\agenbancos2008crtm05+LaUnion.geojson"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "bancos"
+    },
+    {
+      "geometry": "point",
+      "extent": [
+        4.491245449608273,
+        9.791685953885546,
+        4.505298729144965,
+        9.810585294381784
+      ],
+      "id": "gasolineras",
+      "class": "",
+      "Datasource": {
+        "file": "layers\\gasolineras2008crtm05+LaUnion.geojson",
+        "id": "gasolineras",
+        "project": "proyecto3sig",
+        "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "gasolineras"
+    },
+    {
+      "geometry": "point",
+      "extent": [
+        4.457436687115915,
+        9.775569198810889,
+        4.517666208749741,
+        9.825384166146964
+      ],
+      "id": "poblados",
+      "class": "",
+      "Datasource": {
+        "file": "layers\\poblados2008crtm05+LaUnion.geojson",
+        "id": "poblados",
+        "project": "proyecto3sig",
+        "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "poblados"
+    },
+    {
+      "geometry": "point",
+      "extent": [
+        4.506507390539669,
+        9.79264936887832,
+        4.506507390539669,
+        9.79264936887832
+      ],
+      "id": "hospitales",
+      "class": "",
+      "Datasource": {
+        "file": "layers\\hospitales2008crtm05+LaUnion.geojson",
+        "id": "hospitales",
+        "project": "proyecto3sig",
+        "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "hospitales"
+    },
+    {
+      "geometry": "point",
+      "extent": [
+        4.506471927073461,
+        9.792656220470066,
+        4.506471927073461,
+        9.792656220470066
+      ],
+      "id": "clinicas",
+      "class": "",
+      "Datasource": {
+        "file": "layers\\clinicas2008crtm05+LaUnion.geojson",
+        "id": "clinicas",
+        "project": "proyecto3sig",
+        "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs"
+      },
+      "srs-name": "900913",
+      "srs": "+proj=tmerc +lat_0=0 +lon_0=-84 +k=0.9999 +x_0=500000 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "advanced": {},
+      "name": "clinicas"
+    }
+  ],
+  "scale": 1,
+  "metatile": 2,
+  "name": "P3SIGMJ",
+  "description": "",
+  "attribution": ""
+}
